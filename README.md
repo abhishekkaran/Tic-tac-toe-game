@@ -72,6 +72,7 @@ Simply open the deployed link (if hosted on GitHub Pages).
 ## 📁 Project Structure
 
 Tic-tac-toe-game/
+
 │
 ├── index.html      # Main HTML file
 ├── style.css       # Styles and layout
